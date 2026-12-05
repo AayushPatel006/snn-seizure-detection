@@ -1,0 +1,7 @@
+data/
+*.npy
+*.edf
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+_results/**/parts/
