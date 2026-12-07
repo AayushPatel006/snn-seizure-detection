@@ -1,0 +1,42 @@
+# Smoke test of the whole pipeline on synthetic EEG (no download needed).
+out_dir: results/synthetic
+protocol: both
+threads: 2
+dataset:
+  name: synthetic
+  params: {n_patients: 4, recs_per_patient: 8, duration_s: 600, fs: 128.0, seed: 0}
+patients: [syn00, syn01, syn02, syn03]
+held_out: [syn00, syn01]          # LOPO folds to run for Q3
+seeds: [0]
+model_list: [snn, cnn, lstm]
+split: {val_seizure_recs: 1, test_frac: 0.4}
+
+train:
+  win_s: 2.0            # window length (s)
+  stride_s: 0.5         # one decision every 0.5 s
+  epochs: 12
+  samples_per_epoch: 3072
+  pos_fraction: 0.3
+  batch_size: 64
+  lr: 0.002
+  weight_decay: 0.0001
+  patience: 4
+  val_samples: 1500
+  exclude_postictal_s: 30
+  augment: true
+
+adapt_train: {epochs: 6, samples_per_epoch: 1024, lr: 0.003, patience: 3}
+adapt_seizure_recs: 1
+adapt_nonseizure_recs: 2
+
+models:
+  snn: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  cnn: {}
+  lstm: {hidden: 64, layers: 2}
+
+eval:
+  k: 4                  # alarm when 4 consecutive decisions (2 s) are >= tau
+  refractory_s: 60
+  pre_tol_s: 0
+  post_tol_s: 30
+  max_fa_per_hour: 1.0  # threshold-selection budget on validation

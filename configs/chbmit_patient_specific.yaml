@@ -1,0 +1,37 @@
+# Q1/Q2 on CHB-MIT. Run download_chbmit.sh + preprocess_chbmit.py first.
+out_dir: results/chbmit_ps
+protocol: patient_specific
+dataset: {name: chbmit, cache: data/cache}
+# Patients with >= 3 seizure files and a stable 18-channel montage. Start with 2, then add more.
+patients: [chb01, chb03, chb05, chb08, chb10]
+seeds: [0, 1, 2]
+model_list: [snn, cnn, lstm, snn_norec, snn_current]   # last two are SNN ablations
+split: {val_seizure_recs: 1, test_frac: 0.4}
+
+train:
+  win_s: 2.0
+  stride_s: 0.5
+  epochs: 30
+  samples_per_epoch: 8192
+  pos_fraction: 0.3
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 6
+  val_samples: 4000
+  exclude_postictal_s: 60
+  augment: true
+
+models:
+  snn: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  snn_norec: {hidden: [128, 64], encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  snn_current: {hidden: [128, 64], recurrent: true, readout_s: 0.5, dropout: 0.1}
+  cnn: {}
+  lstm: {hidden: 64, layers: 2}
+
+eval:
+  k: 4
+  refractory_s: 60
+  pre_tol_s: 0
+  post_tol_s: 30
+  max_fa_per_hour: 1.0

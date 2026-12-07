@@ -1,0 +1,42 @@
+# Q1/Q2 on CHB-MIT. Run download_chbmit.sh + preprocess_chbmit.py first.
+out_dir: results/chbmit_lopo
+protocol: cross_patient
+dataset: {name: chbmit, cache: data/cache}
+# Patients with >= 3 seizure files and a stable 18-channel montage. Start with 2, then add more.
+patients: [chb01, chb02, chb03, chb05, chb08, chb10, chb21]   # chb21 = same subject as chb01; kept on the same side automatically
+seeds: [0]
+model_list: [snn, cnn, lstm]
+split: {val_seizure_recs: 1, test_frac: 0.4}
+
+train:
+  win_s: 2.0
+  stride_s: 0.5
+  epochs: 30
+  samples_per_epoch: 8192
+  pos_fraction: 0.3
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 6
+  val_samples: 4000
+  exclude_postictal_s: 60
+  augment: true
+
+models:
+  snn: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  snn_norec: {hidden: [128, 64], encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  snn_current: {hidden: [128, 64], recurrent: true, readout_s: 0.5, dropout: 0.1}
+  cnn: {}
+  lstm: {hidden: 64, layers: 2}
+
+eval:
+  k: 4
+  refractory_s: 60
+  pre_tol_s: 0
+  post_tol_s: 30
+  max_fa_per_hour: 1.0
+
+held_out: [chb03, chb05, chb08]
+adapt_seizure_recs: 1        # "small amount of a new patient's labelled data"
+adapt_nonseizure_recs: 2
+adapt_train: {epochs: 8, samples_per_epoch: 2048, lr: 0.003, patience: 3}
