@@ -17,19 +17,22 @@ from scipy.stats import wilcoxon  # noqa: E402
 
 COLS = ["event_sensitivity", "fa_per_hour", "latency_median", "latency_mean", "auroc", "auprc", "f1",
         "precision", "specificity"]
-COLORS = {"snn": "#2a6fdb", "cnn": "#e07b39", "lstm": "#3a9e6f", "snn_norec": "#7a5cc4", "snn_current": "#b5487a"}
+COLORS = {"snn": "#2a6fdb", "cnn": "#e07b39", "lstm": "#3a9e6f", "snn_norec": "#7a5cc4", "snn_current": "#b5487a",
+          "snn_stream": "#0b3d91", "snn_stream_sparse": "#17a2b8"}
 
 
 def fmt(df):
     return df.to_markdown(floatfmt=".3f")
 
 
-def paired_latency(rows, ref="snn"):
+def paired_latency(rows, ref=None):
     out = []
     per = {}
     for r in rows:
         for s in r["per_seizure"]:
             per.setdefault(r["model"], {})[(r["patient"], r["seed"], s["rec"], s["onset"])] = s["latency"]
+    if ref is None:  # compare the best SNN variant present against everything else
+        ref = next((m for m in ("snn_stream", "snn_stream_sparse", "snn") if m in per), None)
     if ref not in per:
         return out
     for m in per:
@@ -53,6 +56,15 @@ def main(d):
         df = pd.DataFrame(rows)
         md.append("## Q1/Q2 patient-specific (mean over patients and seeds)\n")
         md.append(fmt(df.groupby("model")[COLS].mean()))
+        if "firing_rates_test" in df:
+            fr = df.dropna(subset=["firing_rates_test"]).copy()
+            if len(fr):
+                fr["layer1_rate"] = fr["firing_rates_test"].map(lambda r: r[0])
+                fr["layer2_rate"] = fr["firing_rates_test"].map(lambda r: r[-1])
+                md.append("\n\n### SNN firing rates over the whole test set\n")
+                md.append(fmt(fr.groupby("model")[["layer1_rate", "layer2_rate"]].mean()))
+        md.append("\n\n### Totals (all patients and seeds)\n")
+        md.append(fmt(df.groupby("model")[["n_seizures", "n_detected", "n_false_alarms"]].sum()))
         md.append("\n\n### Per patient\n")
         md.append(fmt(df.groupby(["patient", "model"])[["event_sensitivity", "fa_per_hour", "latency_median", "auroc"]].mean()))
         md.append("\n\n### Paired latency test (seizures detected by both)\n")
