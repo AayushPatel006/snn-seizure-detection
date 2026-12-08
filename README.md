@@ -13,10 +13,19 @@ Raw EEG -> causal filter (0.5-40 Hz, 60 Hz notch) -> 128 Hz -> 2 s windows every
         -> event sensitivity, FA/h, latency, AUROC/AUPRC
 ```
 
+## v2: improved SNN (see CHANGES_v2.md)
+New model `snn_stream` runs continuously over each recording with carried neuron state, is trained with a
+loss at every time step, and uses delta threshold 0.5. `snn_stream_sparse` adds a firing-rate penalty.
+The alarm threshold is now chosen robustly, and training over-samples seizure onsets; both apply to all models.
+```bash
+python scripts/run.py --config configs/chbmit_v2.yaml
+python scripts/report.py results/chbmit_v2
+```
+
 ## Setup
 ```bash
 pip install -r requirements.txt
-python -m pytest -q tests          # alarm rule, metrics, delta encoder, CHB-MIT summary parser
+python -m pytest -q tests          # 11 tests: alarm rule, metrics, encoder, parser, streaming == one pass
 ```
 
 ## 1. Smoke test (no download, ~1 h on 2 CPU cores, minutes on a GPU box)
@@ -55,4 +64,5 @@ CUDA is used automatically when available; force it with `device: cuda` / `devic
 | `scripts/report.py` | tables, figures, paired Wilcoxon latency test |
 
 ## Model variants (`model_list`)
-`snn`, `cnn`, `lstm`, and ablations `snn_norec` (no recurrence) and `snn_current` (no spike encoding).
+`snn`, `cnn`, `lstm`, ablations `snn_norec` (no recurrence) and `snn_current` (no spike encoding),
+and v2 `snn_stream`, `snn_stream_sparse` (any name starting with `snn` reads its settings from `models:`).
