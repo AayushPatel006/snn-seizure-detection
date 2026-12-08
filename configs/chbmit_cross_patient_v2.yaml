@@ -1,0 +1,53 @@
+# v2: improved SNN on CHB-MIT (patient-specific, Q1 + Q2).
+# Changes vs chbmit_patient_specific.yaml are marked [v2]. Everything else is identical,
+# and every change outside the `models:` block applies to ALL models, so the comparison stays fair.
+out_dir: results/chbmit_lopo_v2
+protocol: cross_patient
+dataset: {name: chbmit, cache: data/cache}
+patients: [chb01, chb02, chb03, chb05, chb08, chb10, chb21]   # chb21 = chb01, kept on the same side
+seeds: [0, 1, 2]
+# snn = the v1 SNN, re-run under the new threshold rule so you can see each change separately
+model_list: [snn_stream, cnn, lstm]
+split: {val_seizure_recs: auto, test_frac: 0.4}        # [v2] 2 validation seizures when a patient has >= 6
+
+train:
+  win_s: 2.0
+  stride_s: 0.5
+  epochs: 30
+  samples_per_epoch: 8192
+  pos_fraction: 0.3
+  onset_fraction: 0.3        # [v2] 30% of seizure samples come from the first 10 s of a seizure (all models)
+  onset_s: 10
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 6
+  val_samples: 4000
+  exclude_postictal_s: 60
+  augment: true
+
+models:
+  # [v2] streaming SNN: trained on 4 s windows with a loss at every step, then run continuously
+  snn_stream: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.5, readout_s: 0.5, dropout: 0.1,
+               streaming: true, seq_loss: true, train_win_s: 4.0, burn_in_s: 1.0}
+  # [v2] same + one-sided firing-rate penalty (only layers firing above 10% are penalised)
+  snn_stream_sparse: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.5, readout_s: 0.5, dropout: 0.1,
+                      streaming: true, seq_loss: true, train_win_s: 4.0, burn_in_s: 1.0,
+                      rate_reg: 1.0, target_rate: 0.10}
+  snn: {hidden: [128, 64], recurrent: true, encoding: delta, delta_thr: 0.3, readout_s: 0.5, dropout: 0.1}
+  cnn: {}
+  lstm: {hidden: 64, layers: 2}
+
+eval:
+  k: 4
+  refractory_s: 60
+  pre_tol_s: 0
+  post_tol_s: 30
+  max_fa_per_hour: 1.0
+  tau_cap_quantile: 0.25     # [v2] tau <= 25th percentile of validation seizure-window probabilities
+  max_tau: 0.95              # [v2] never demand more than 95% confidence
+
+held_out: [chb01, chb03, chb05, chb08, chb10]
+adapt_seizure_recs: 1
+adapt_nonseizure_recs: 2
+adapt_train: {epochs: 8, samples_per_epoch: 2048, lr: 0.003, patience: 3}
