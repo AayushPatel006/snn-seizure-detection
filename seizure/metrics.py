@@ -82,11 +82,20 @@ def window_metrics(preds: List[dict], tau: float) -> Dict:
 
 
 def choose_threshold(preds, k, max_fa_per_hour=1.0, refractory_s=60.0, pre_tol_s=0.0, post_tol_s=30.0,
-                     grid=None):
+                     grid=None, cap_quantile=None, max_tau=None):
     """Same procedure for every model: on *validation* recordings pick the tau that
     maximises event sensitivity subject to FA/h <= max_fa_per_hour, breaking ties by
     lower median latency. If no tau meets the FA budget, take the tau with the
-    fewest false alarms."""
+    fewest false alarms.
+
+    Robustness (v2). With one validation seizure the rule above can return a tau
+    so high (0.99) that the test recordings raise no alarm at all, even when the
+    model ranks windows almost perfectly (AUROC > 0.95). Two optional caps:
+      cap_quantile: tau may not exceed this quantile of the model's probabilities
+                    on validation *seizure* windows (0.25 -> at least 75% of
+                    seizure windows sit above tau);
+      max_tau:      hard upper limit.
+    Both are applied identically to every model."""
     if grid is None:
         grid = np.unique(np.r_[np.linspace(0.05, 0.95, 19), 0.975, 0.99, 0.995])
     best, best_key, fallback, fb_key = None, None, None, None
@@ -100,7 +109,20 @@ def choose_threshold(preds, k, max_fa_per_hour=1.0, refractory_s=60.0, pre_tol_s
         key2 = (-m["fa_per_hour"], m["event_sensitivity"])
         if fb_key is None or key2 > fb_key:
             fallback, fb_key = tau, key2
-    return float(best if best is not None else fallback)
+    tau = float(best if best is not None else fallback)
+    if cap_quantile is not None:
+        ps = np.concatenate([r["p"][r["y"] == 1] for r in preds]) if preds else np.array([])
+        if len(ps):
+            tau = min(tau, float(np.quantile(ps, cap_quantile)))
+    if max_tau is not None:
+        tau = min(tau, float(max_tau))
+    return tau
+
+
+def choose_threshold_cfg(preds, ev):
+    """choose_threshold driven by the `eval` block of a config."""
+    return choose_threshold(preds, ev["k"], ev["max_fa_per_hour"], ev["refractory_s"], ev["pre_tol_s"],
+                            ev["post_tol_s"], cap_quantile=ev.get("tau_cap_quantile"), max_tau=ev.get("max_tau"))
 
 
 def latency_fa_curve(preds, k, refractory_s=60.0, pre_tol_s=0.0, post_tol_s=30.0, grid=None):
