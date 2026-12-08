@@ -22,7 +22,7 @@ import numpy as np
 import torch
 
 from .data.chbmit import SAME_SUBJECT
-from .metrics import choose_threshold, event_metrics, latency_fa_curve, window_metrics
+from .metrics import choose_threshold_cfg, event_metrics, latency_fa_curve, window_metrics
 from .models import build_model
 from .preprocess import ChannelScaler
 from .train import predict_recordings, set_seed, train_model
@@ -36,6 +36,8 @@ def split_recordings(recs, val_seizure_recs=1, test_frac=0.4):
     if len(sz) < 3:
         raise ValueError(f"{recs[0].patient}: need >= 3 seizure recordings, found {len(sz)}")
     n_test = max(1, int(round(test_frac * len(sz))))
+    if val_seizure_recs == "auto":   # 2 validation seizure files when the patient has >= 6
+        val_seizure_recs = 2 if len(sz) >= 6 else 1
     n_val = val_seizure_recs
     tr_sz, va_sz, te_sz = sz[:len(sz) - n_test - n_val], sz[len(sz) - n_test - n_val:len(sz) - n_test], sz[len(sz) - n_test:]
     n = len(nz)
@@ -63,14 +65,17 @@ def _fit_eval(model_name, train_recs, val_recs, test_recs, cfg, seed, log):
     model, hist = train_model(model, train_recs, val_recs, scaler, tcfg, log=log)
     train_s = time.time() - t0
     vp = predict_recordings(model, val_recs, scaler, tcfg["win_s"], tcfg["stride_s"])
-    tau = choose_threshold(vp, ev["k"], ev["max_fa_per_hour"], ev["refractory_s"], ev["pre_tol_s"], ev["post_tol_s"])
+    tau = choose_threshold_cfg(vp, ev)
     tp = predict_recordings(model, test_recs, scaler, tcfg["win_s"], tcfg["stride_s"])
+    test_rates = model.mean_test_rates() if hasattr(model, "mean_test_rates") else None
     m = _summ(tp, tau, ev)
     m["curve"] = latency_fa_curve(tp, ev["k"], ev["refractory_s"], ev["pre_tol_s"], ev["post_tol_s"])
     m["train_seconds"] = train_s
     m["epochs_run"] = len(hist)
     if hasattr(model, "firing_rates"):
         m["firing_rates"] = model.firing_rates()
+    if test_rates is not None:   # v2: mean over the whole test set, not the last batch
+        m["firing_rates_test"] = test_rates
     return model, scaler, m
 
 
@@ -117,7 +122,7 @@ def run_cross_patient(data, cfg, out_dir, log=print):
                 res = {"general": m_gen}
                 # (b) threshold-only adaptation
                 hv = predict_recordings(model, hs["val"], scaler, win, stride)
-                tau_b = choose_threshold(hv, ev["k"], ev["max_fa_per_hour"], ev["refractory_s"], ev["pre_tol_s"], ev["post_tol_s"])
+                tau_b = choose_threshold_cfg(hv, ev)
                 tp = predict_recordings(model, hs["test"], scaler, win, stride)
                 res["thr_adapt"] = _summ(tp, tau_b, ev)
                 # (c) readout fine-tune on adaptation split
@@ -129,7 +134,7 @@ def run_cross_patient(data, cfg, out_dir, log=print):
                 model, _ = train_model(model, adapt, hs["val"], scaler, acfg, log=log,
                                        params=[p for p in model.parameters() if p.requires_grad])
                 hv = predict_recordings(model, hs["val"], scaler, win, stride)
-                tau_c = choose_threshold(hv, ev["k"], ev["max_fa_per_hour"], ev["refractory_s"], ev["pre_tol_s"], ev["post_tol_s"])
+                tau_c = choose_threshold_cfg(hv, ev)
                 tp = predict_recordings(model, hs["test"], scaler, win, stride)
                 res["head_finetune"] = _summ(tp, tau_c, ev)
                 for variant, m in res.items():
