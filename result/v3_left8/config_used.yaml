@@ -1,0 +1,65 @@
+out_dir: results/chbmit_v3_wearable4
+protocol: patient_specific
+dataset:
+  name: chbmit
+  cache: /content/cache
+patients:
+- chb01
+- chb03
+- chb05
+- chb08
+- chb10
+seeds:
+- 0
+model_list:
+- snn_stream_sparse
+- cnn
+- lstm
+split:
+  val_seizure_recs: auto
+  test_frac: 0.4
+train:
+  win_s: 2.0
+  stride_s: 0.5
+  epochs: 30
+  samples_per_epoch: 8192
+  pos_fraction: 0.3
+  onset_fraction: 0.3
+  onset_s: 10
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 6
+  val_samples: 4000
+  exclude_postictal_s: 60
+  augment: true
+models:
+  snn_stream_sparse:
+    hidden:
+    - 128
+    - 64
+    recurrent: true
+    encoding: delta
+    delta_thr: 0.5
+    readout_s: 0.5
+    dropout: 0.1
+    streaming: true
+    seq_loss: true
+    train_win_s: 4.0
+    burn_in_s: 1.0
+    rate_reg: 1.0
+    target_rate: 0.1
+  cnn: {}
+  lstm:
+    hidden: 64
+    layers: 2
+eval:
+  k: 4
+  refractory_s: 60
+  pre_tol_s: 0
+  post_tol_s: 30
+  max_fa_per_hour: 1.0
+  tau_cap_quantile: 0.25
+  max_tau: 0.95
+save_preds: true
+channels: left8
