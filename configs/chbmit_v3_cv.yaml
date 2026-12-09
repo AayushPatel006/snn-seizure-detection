@@ -1,0 +1,35 @@
+# v3 B: rotating test seizure (cross-validation over seizure recordings).
+# Every seizure recording of each patient is the test set exactly once, so all ~38 seizures of the
+# 7 patients become test cases (v2 had 13). This is the experiment that can settle SNN vs CNN latency.
+# Note: training may use recordings made *after* the test recording (standard for cross-validation,
+# but different from the chronological v2 split); say so in the report.
+# chb21 is the same child as chb01; that is fine here because every model is patient-specific.
+# Estimated GPU time: about 10 h (38 folds x (sparse SNN + CNN), 1 seed). Set cv.max_folds: 2 to try it first.
+out_dir: results/chbmit_v3_cv
+protocol: seizure_cv
+dataset: {name: chbmit, cache: data/cache}
+patients: [chb01, chb02, chb03, chb05, chb08, chb10, chb21]
+seeds: [0]
+model_list: [snn_stream_sparse, cnn]
+split: {val_seizure_recs: auto, test_frac: 0.4}
+train: {win_s: 2.0, stride_s: 0.5, epochs: 30, samples_per_epoch: 8192, pos_fraction: 0.3, onset_fraction: 0.3,
+  onset_s: 10, batch_size: 128, lr: 0.001, weight_decay: 0.0001, patience: 6, val_samples: 4000, exclude_postictal_s: 60,
+  augment: true}
+models:
+  snn_stream_sparse:
+    hidden: [128, 64]
+    recurrent: true
+    encoding: delta
+    delta_thr: 0.5
+    readout_s: 0.5
+    dropout: 0.1
+    streaming: true
+    seq_loss: true
+    train_win_s: 4.0
+    burn_in_s: 1.0
+    rate_reg: 1.0
+    target_rate: 0.1
+  cnn: {}
+eval: {k: 4, refractory_s: 60, pre_tol_s: 0, post_tol_s: 30, max_fa_per_hour: 1.0, tau_cap_quantile: 0.25, max_tau: 0.95}
+save_preds: true
+cv: {max_folds: null, keep_curves: true}
