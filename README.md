@@ -13,6 +13,16 @@ Raw EEG -> causal filter (0.5-40 Hz, 60 Hz notch) -> 128 Hz -> 2 s windows every
         -> event sensitivity, FA/h, latency, AUROC/AUPRC
 ```
 
+## v3: more experiments (see CHANGES_v3.md)
+Eight new experiments (rotating test seizures, window-length sweep, fewer electrodes, noise and lost
+electrodes, weight quantization, alarm-rule sweep, early warnings, delay vs seizure length and SNN+CNN fusion).
+No model or training rule changed, so v2 results stay reproducible.
+```bash
+python scripts/run.py --config configs/chbmit_v3_core.yaml
+python scripts/report.py results/chbmit_v3_core
+python scripts/analyze_preds.py results/chbmit_v3_core
+```
+
 ## v2: improved SNN (see CHANGES_v2.md)
 New model `snn_stream` runs continuously over each recording with carried neuron state, is trained with a
 loss at every time step, and uses delta threshold 0.5. `snn_stream_sparse` adds a firing-rate penalty.
