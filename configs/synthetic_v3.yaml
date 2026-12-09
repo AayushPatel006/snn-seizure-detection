@@ -1,0 +1,38 @@
+# v3 smoke test on synthetic EEG (checks every feature runs; numbers mean nothing)
+out_dir: results/synthetic_v3
+protocol: patient_specific
+dataset:
+  name: synthetic
+  params: {n_patients: 4, recs_per_patient: 8, duration_s: 600, fs: 128.0, seed: 0}
+patients: [syn00, syn01]
+seeds: [0]
+model_list: [snn_stream_sparse, cnn, cnn_w1]
+split: {val_seizure_recs: auto, test_frac: 0.4}
+train: {win_s: 2.0, stride_s: 0.5, epochs: 2, samples_per_epoch: 512, pos_fraction: 0.3, onset_fraction: 0.3, onset_s: 10,
+  batch_size: 64, lr: 0.002, weight_decay: 0.0001, patience: 3, val_samples: 400, exclude_postictal_s: 30, augment: true}
+models:
+  snn_stream_sparse:
+    hidden: [128, 64]
+    recurrent: true
+    encoding: delta
+    delta_thr: 0.5
+    readout_s: 0.5
+    dropout: 0.1
+    streaming: true
+    seq_loss: true
+    train_win_s: 4.0
+    burn_in_s: 1.0
+    rate_reg: 1.0
+    target_rate: 0.1
+  cnn: {}
+  cnn_w1: {win_s: 1.0}
+eval: {k: 4, refractory_s: 60, pre_tol_s: 0, post_tol_s: 30, max_fa_per_hour: 1.0, tau_cap_quantile: 0.25, max_tau: 0.95}
+threads: 2
+save_preds: true
+robustness:
+- {noise_std: 0.5}
+- {noise_std: 1.0}
+- {drop_channels: 2}
+- {noise_std: 0.5, noise_band: white}
+quantize_bits: [8, 2]
+cv: {max_folds: 2}
