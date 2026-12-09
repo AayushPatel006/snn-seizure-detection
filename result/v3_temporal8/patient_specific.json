@@ -1,0 +1,4380 @@
+[
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.4181063267617084,
+  "n_false_alarms": 4,
+  "hours": 9.566944444444445,
+  "latency_median": 3.5,
+  "latency_mean": 4.833333333333333,
+  "latency_q25": 3.5,
+  "latency_q75": 5.5,
+  "per_seizure": [
+   {
+    "rec": "chb01_18",
+    "onset": 1720.0,
+    "offset": 1810.0,
+    "detected": true,
+    "latency": 3.5
+   },
+   {
+    "rec": "chb01_21",
+    "onset": 327.0,
+    "offset": 420.0,
+    "detected": true,
+    "latency": 3.5
+   },
+   {
+    "rec": "chb01_26",
+    "onset": 1862.0,
+    "offset": 1963.0,
+    "detected": true,
+    "latency": 7.5
+   }
+  ],
+  "precision": 0.6890595009596929,
+  "sensitivity": 0.6287215411558669,
+  "specificity": 0.997647024648143,
+  "f1": 0.6575091575091575,
+  "auroc": 0.984408784736383,
+  "auprc": 0.7064228130910563,
+  "tau": 0.1,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 0.5226329084521355,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 0.4181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 0.4181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 0.4181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 0.4181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 0.2090531633808542,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 0.2090531633808542,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 7.0
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 7.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 7.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 7.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.5
+   }
+  ],
+  "train_seconds": 744.1340560913086,
+  "epochs_run": 13,
+  "firing_rates": [
+   0.10820236057043076,
+   0.20496368408203125
+  ],
+  "firing_rates_test": [
+   0.1030503351158566,
+   0.2069235461950302
+  ],
+  "win_s": 2.0,
+  "n_params": 27457,
+  "patient": "chb01",
+  "model": "snn_stream_sparse",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.2090531633808542,
+  "n_false_alarms": 2,
+  "hours": 9.566944444444445,
+  "latency_median": 4.0,
+  "latency_mean": 4.833333333333333,
+  "latency_q25": 3.5,
+  "latency_q75": 5.75,
+  "per_seizure": [
+   {
+    "rec": "chb01_18",
+    "onset": 1720.0,
+    "offset": 1810.0,
+    "detected": true,
+    "latency": 4.0
+   },
+   {
+    "rec": "chb01_21",
+    "onset": 327.0,
+    "offset": 420.0,
+    "detected": true,
+    "latency": 3.0
+   },
+   {
+    "rec": "chb01_26",
+    "onset": 1862.0,
+    "offset": 1963.0,
+    "detected": true,
+    "latency": 7.5
+   }
+  ],
+  "precision": 0.9020618556701031,
+  "sensitivity": 0.9194395796847635,
+  "specificity": 0.9991721012650874,
+  "f1": 0.9106678230702515,
+  "auroc": 0.996480355662468,
+  "auprc": 0.9600580445181182,
+  "tau": 0.9,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 8.571179698615023,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 6.898754391568189,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 6.167068319735199,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 5.539908829592636,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 5.0172759211405005,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 4.390116430997939,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 3.97201010423623,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 3.5539037774745212,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 2.8222177056415316,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 2.6131645422606775,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 2.5086379605702502,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 2.299584797189396,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 2.299584797189396,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 2.299584797189396,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 2.1950582154989693,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 2.1950582154989693,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 1.7769518887372606,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 1.4633721436659795,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 1.2543189802851251,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.940739235213844,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.940739235213844,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.8362126535234168,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.8362126535234168,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.8362126535234168,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.8362126535234168,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.7316860718329897,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.7316860718329897,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.6271594901425626,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.5226329084521355,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.5226329084521355,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.3135797450712813,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.2090531633808542,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.2090531633808542,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.2090531633808542,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.1045265816904271,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   }
+  ],
+  "train_seconds": 19.68363857269287,
+  "epochs_run": 13,
+  "win_s": 2.0,
+  "n_params": 103137,
+  "patient": "chb01",
+  "model": "cnn",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 2.5086379605702502,
+  "n_false_alarms": 24,
+  "hours": 9.566944444444445,
+  "latency_median": 4.5,
+  "latency_mean": 4.666666666666667,
+  "latency_q25": 4.25,
+  "latency_q75": 5.0,
+  "per_seizure": [
+   {
+    "rec": "chb01_18",
+    "onset": 1720.0,
+    "offset": 1810.0,
+    "detected": true,
+    "latency": 4.0
+   },
+   {
+    "rec": "chb01_21",
+    "onset": 327.0,
+    "offset": 420.0,
+    "detected": true,
+    "latency": 5.5
+   },
+   {
+    "rec": "chb01_26",
+    "onset": 1862.0,
+    "offset": 1963.0,
+    "detected": true,
+    "latency": 4.5
+   }
+  ],
+  "precision": 0.5056285178236398,
+  "sensitivity": 0.9439579684763573,
+  "specificity": 0.9923455678368603,
+  "f1": 0.6585216860109957,
+  "auroc": 0.9950472465963294,
+  "auprc": 0.84608416116885,
+  "tau": 0.95,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 4.808222757759647,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 4.599169594378792,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 4.599169594378792,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 4.494643012688365,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 4.390116430997939,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 4.181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 4.181063267617084,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 4.076536685926657,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 4.076536685926657,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 4.076536685926657,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 3.97201010423623,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 3.8674835225458026,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 3.8674835225458026,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 3.762956940855376,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 3.762956940855376,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 3.762956940855376,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 3.5539037774745212,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 3.5539037774745212,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 3.5539037774745212,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 3.5539037774745212,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 3.4493771957840944,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 3.2403240324032403,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 3.0312708690223857,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 3.0312708690223857,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 3.0312708690223857,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 3.0312708690223857,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 2.926744287331959,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 2.926744287331959,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 2.926744287331959,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 2.8222177056415316,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 2.717691123951105,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 2.717691123951105,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 2.5086379605702502,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 2.299584797189396,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 1.2543189802851251,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   }
+  ],
+  "train_seconds": 28.310235023498535,
+  "epochs_run": 20,
+  "win_s": 2.0,
+  "n_params": 59745,
+  "patient": "chb01",
+  "model": "lstm",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 2.456880506266286,
+  "n_false_alarms": 22,
+  "hours": 8.954444444444444,
+  "latency_median": 2.5,
+  "latency_mean": 2.3333333333333335,
+  "latency_q25": 2.25,
+  "latency_q75": 2.5,
+  "per_seizure": [
+   {
+    "rec": "chb03_34",
+    "onset": 1982.0,
+    "offset": 2029.0,
+    "detected": true,
+    "latency": 2.0
+   },
+   {
+    "rec": "chb03_35",
+    "onset": 2592.0,
+    "offset": 2656.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb03_36",
+    "onset": 1725.0,
+    "offset": 1778.0,
+    "detected": true,
+    "latency": 2.5
+   }
+  ],
+  "precision": 0.19784449576597382,
+  "sensitivity": 0.7764350453172205,
+  "specificity": 0.9838304211539058,
+  "f1": 0.31533742331288345,
+  "auroc": 0.9669114858289395,
+  "auprc": 0.5671746113735254,
+  "tau": 0.3,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 12.061049758034496,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 9.045787318525871,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 7.258965132150391,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 6.36555403896265,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 5.47214294577491,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 4.578731852587169,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 4.020349919344832,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 3.685320759399429,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 3.5736443727509615,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 3.1269388261570916,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 2.456880506266286,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 2.233527732969351,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 2.233527732969351,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 2.1218513463208835,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 2.010174959672416,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 1.8984985730239483,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 1.7868221863754807,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 1.6751457997270134,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 1.6751457997270134,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 1.5634694130785458,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 1.5634694130785458,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 1.4517930264300782,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 1.228440253133143,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 1.228440253133143,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 1.228440253133143,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 1.1167638664846755,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 1.005087479836208,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.8934110931877404,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.7817347065392729,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.7817347065392729,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.7817347065392729,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.7817347065392729,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.4467055465938702,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.11167638664846755,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  ],
+  "train_seconds": 575.0165235996246,
+  "epochs_run": 10,
+  "firing_rates": [
+   0.0914645716547966,
+   0.2538401186466217
+  ],
+  "firing_rates_test": [
+   0.09007439952757623,
+   0.24719496932294632
+  ],
+  "win_s": 2.0,
+  "n_params": 27457,
+  "patient": "chb03",
+  "model": "snn_stream_sparse",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 5.91884849236878,
+  "n_false_alarms": 53,
+  "hours": 8.954444444444444,
+  "latency_median": 1.5,
+  "latency_mean": 11.833333333333334,
+  "latency_q25": 1.0,
+  "latency_q75": 17.5,
+  "per_seizure": [
+   {
+    "rec": "chb03_34",
+    "onset": 1982.0,
+    "offset": 2029.0,
+    "detected": true,
+    "latency": 33.5
+   },
+   {
+    "rec": "chb03_35",
+    "onset": 2592.0,
+    "offset": 2656.0,
+    "detected": true,
+    "latency": 1.5
+   },
+   {
+    "rec": "chb03_36",
+    "onset": 1725.0,
+    "offset": 1778.0,
+    "detected": true,
+    "latency": 0.5
+   }
+  ],
+  "precision": 0.221895664952241,
+  "sensitivity": 0.9123867069486404,
+  "specificity": 0.9835666180441327,
+  "f1": 0.3569739952718676,
+  "auroc": 0.9723539544822197,
+  "auprc": 0.7452778554569992,
+  "tau": 0.05,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 5.91884849236878,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 4.578731852587169,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 3.685320759399429,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 3.238615212805559,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 2.5685568929147538,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 2.3452041196178186,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 1.7868221863754807,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 1.5634694130785458,
+    "sensitivity": 0.6666666666666666,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 1.3401166397816107,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 1.005087479836208,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 1.005087479836208,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 0.8934110931877404,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 0.6700583198908053,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 0.6700583198908053,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 1.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.5583819332423378,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.4467055465938702,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.4467055465938702,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.33502915994540267,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.2233527732969351,
+    "sensitivity": 1.0,
+    "latency_median": 2.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.2233527732969351,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.11167638664846755,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.11167638664846755,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   }
+  ],
+  "train_seconds": 13.565142393112183,
+  "epochs_run": 9,
+  "win_s": 2.0,
+  "n_params": 103137,
+  "patient": "chb03",
+  "model": "cnn",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 11.614344211440626,
+  "n_false_alarms": 104,
+  "hours": 8.954444444444444,
+  "latency_median": 2.5,
+  "latency_mean": 11.666666666666666,
+  "latency_q25": 2.5,
+  "latency_q75": 16.25,
+  "per_seizure": [
+   {
+    "rec": "chb03_34",
+    "onset": 1982.0,
+    "offset": 2029.0,
+    "detected": true,
+    "latency": 30.0
+   },
+   {
+    "rec": "chb03_35",
+    "onset": 2592.0,
+    "offset": 2656.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb03_36",
+    "onset": 1725.0,
+    "offset": 1778.0,
+    "detected": true,
+    "latency": 2.5
+   }
+  ],
+  "precision": 0.10853322847031066,
+  "sensitivity": 0.8338368580060423,
+  "specificity": 0.9648210794202539,
+  "f1": 0.19206680584551147,
+  "auroc": 0.9694585196215225,
+  "auprc": 0.1380817250314171,
+  "tau": 0.95,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 19.65504405013029,
+    "sensitivity": 1.0,
+    "latency_median": 24.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 18.64995657029408,
+    "sensitivity": 1.0,
+    "latency_median": 24.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 18.314927410348677,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 17.644869090457874,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 17.644869090457874,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 17.198163543864002,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 16.8631343839186,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 16.639781610621664,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 16.41642883732473,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 16.41642883732473,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 16.081399677379327,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 15.96972329073086,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 15.634694130785457,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 15.52301774413699,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 15.07631219754312,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 14.741283037597716,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 14.629606650949249,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 14.517930264300782,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 14.517930264300782,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 14.406253877652315,
+    "sensitivity": 1.0,
+    "latency_median": 25.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 14.071224717706912,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 13.959548331058445,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 13.847871944409976,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 13.847871944409976,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 13.847871944409976,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 13.736195557761508,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 13.736195557761508,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 13.624519171113041,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 13.624519171113041,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 13.401166397816107,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 13.289490011167638,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 13.289490011167638,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 13.177813624519171,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 12.954460851222237,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 12.842784464573768,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 12.619431691276834,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 12.28440253133143,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 11.614344211440626,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 10.274227571659015,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  ],
+  "train_seconds": 12.617767572402954,
+  "epochs_run": 9,
+  "win_s": 2.0,
+  "n_params": 59745,
+  "patient": "chb03",
+  "model": "lstm",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 1.4550881447626156,
+  "n_false_alarms": 13,
+  "hours": 8.934166666666666,
+  "latency_median": 11.25,
+  "latency_mean": 11.25,
+  "latency_q25": 8.125,
+  "latency_q75": 14.375,
+  "per_seizure": [
+   {
+    "rec": "chb05_17",
+    "onset": 2451.0,
+    "offset": 2571.0,
+    "detected": true,
+    "latency": 5.0
+   },
+   {
+    "rec": "chb05_22",
+    "onset": 2348.0,
+    "offset": 2465.0,
+    "detected": true,
+    "latency": 17.5
+   }
+  ],
+  "precision": 0.5684931506849316,
+  "sensitivity": 0.8718487394957983,
+  "specificity": 0.9951008600712319,
+  "f1": 0.6882255389718077,
+  "auroc": 0.9945271372620467,
+  "auprc": 0.8290291144523744,
+  "tau": 0.85,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 34.25053633056618,
+    "sensitivity": 1.0,
+    "latency_median": 33.25
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 24.176849174517304,
+    "sensitivity": 1.0,
+    "latency_median": 27.0
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 19.92351459751889,
+    "sensitivity": 1.0,
+    "latency_median": 15.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 16.789478593414795,
+    "sensitivity": 1.0,
+    "latency_median": 32.0
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 14.103162018468428,
+    "sensitivity": 1.0,
+    "latency_median": 27.75
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 12.760003730995244,
+    "sensitivity": 1.0,
+    "latency_median": 28.75
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 12.200354444548084,
+    "sensitivity": 1.0,
+    "latency_median": 29.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 10.745266299785468,
+    "sensitivity": 1.0,
+    "latency_median": 29.0
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 9.402108012312285,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 8.842458725865125,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 8.50666915399683,
+    "sensitivity": 1.0,
+    "latency_median": 29.75
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 7.723160152970806,
+    "sensitivity": 1.0,
+    "latency_median": 29.75
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 7.163510866523645,
+    "sensitivity": 1.0,
+    "latency_median": 2.25
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 6.827721294655349,
+    "sensitivity": 1.0,
+    "latency_median": 2.25
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 6.26807200820819,
+    "sensitivity": 1.0,
+    "latency_median": 3.75
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 5.820352579050462,
+    "sensitivity": 1.0,
+    "latency_median": 3.75
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 5.372633149892734,
+    "sensitivity": 1.0,
+    "latency_median": 3.75
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 5.1487734353138706,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 4.924913720735006,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 4.701054006156142,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 4.58912414886671,
+    "sensitivity": 1.0,
+    "latency_median": 4.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 4.253334576998415,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 4.141404719708983,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 3.2459658613935267,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 2.910176289525231,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 2.686316574946367,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 2.350527003078071,
+    "sensitivity": 1.0,
+    "latency_median": 10.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 11.0
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 11.0
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 2.014737431209775,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 1.7908777166309113,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 1.6789478593414795,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 1.5670180020520474,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 1.4550881447626156,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 1.4550881447626156,
+    "sensitivity": 1.0,
+    "latency_median": 11.25
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 1.4550881447626156,
+    "sensitivity": 1.0,
+    "latency_median": 11.75
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 1.2312284301837515,
+    "sensitivity": 1.0,
+    "latency_median": 12.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.8954388583154557,
+    "sensitivity": 1.0,
+    "latency_median": 12.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 37.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  ],
+  "train_seconds": 472.53067278862,
+  "epochs_run": 8,
+  "firing_rates": [
+   0.11408403515815735,
+   0.2831811010837555
+  ],
+  "firing_rates_test": [
+   0.11111558210518625,
+   0.27516590178012845
+  ],
+  "win_s": 2.0,
+  "n_params": 27457,
+  "patient": "chb05",
+  "model": "snn_stream_sparse",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.7835090010260237,
+  "n_false_alarms": 7,
+  "hours": 8.934166666666666,
+  "latency_median": 7.75,
+  "latency_mean": 7.75,
+  "latency_q25": 6.875,
+  "latency_q75": 8.625,
+  "per_seizure": [
+   {
+    "rec": "chb05_17",
+    "onset": 2451.0,
+    "offset": 2571.0,
+    "detected": true,
+    "latency": 9.5
+   },
+   {
+    "rec": "chb05_22",
+    "onset": 2348.0,
+    "offset": 2465.0,
+    "detected": true,
+    "latency": 6.0
+   }
+  ],
+  "precision": 0.6850393700787402,
+  "sensitivity": 0.9138655462184874,
+  "specificity": 0.9968894349658616,
+  "f1": 0.783078307830783,
+  "auroc": 0.9907789717439148,
+  "auprc": 0.9297812182408766,
+  "tau": 0.05,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 0.7835090010260237,
+    "sensitivity": 1.0,
+    "latency_median": 7.75
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 0.3357895718682959,
+    "sensitivity": 1.0,
+    "latency_median": 8.0
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 0.22385971457886392,
+    "sensitivity": 1.0,
+    "latency_median": 8.0
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 12.75
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.0
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.0
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.11192985728943196,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 13.75
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 14.0
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 34.75
+   }
+  ],
+  "train_seconds": 17.382734775543213,
+  "epochs_run": 11,
+  "win_s": 2.0,
+  "n_params": 103137,
+  "patient": "chb05",
+  "model": "cnn",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 1.0073687156048876,
+  "n_false_alarms": 9,
+  "hours": 8.934166666666666,
+  "latency_median": 6.5,
+  "latency_mean": 6.5,
+  "latency_q25": 5.25,
+  "latency_q75": 7.75,
+  "per_seizure": [
+   {
+    "rec": "chb05_17",
+    "onset": 2451.0,
+    "offset": 2571.0,
+    "detected": true,
+    "latency": 9.0
+   },
+   {
+    "rec": "chb05_22",
+    "onset": 2348.0,
+    "offset": 2465.0,
+    "detected": true,
+    "latency": 4.0
+   }
+  ],
+  "precision": 0.6223880597014926,
+  "sensitivity": 0.8760504201680672,
+  "specificity": 0.9960651352318148,
+  "f1": 0.7277486910994765,
+  "auroc": 0.9818242692818765,
+  "auprc": 0.8515112685383341,
+  "tau": 0.95,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 4.253334576998415,
+    "sensitivity": 1.0,
+    "latency_median": 4.0
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 3.693685290551255,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 3.357895718682959,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 3.2459658613935267,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 3.2459658613935267,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 3.2459658613935267,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 3.134036004104095,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 3.134036004104095,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 3.022106146814663,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 2.910176289525231,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 2.798246432235799,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 2.686316574946367,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 2.5743867176569353,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 2.5743867176569353,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 2.5743867176569353,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 2.462456860367503,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 2.462456860367503,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 2.350527003078071,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 2.350527003078071,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 2.350527003078071,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 2.350527003078071,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 2.2385971457886393,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 2.2385971457886393,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 2.2385971457886393,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 2.2385971457886393,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 2.1266672884992075,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 2.014737431209775,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 1.7908777166309113,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 1.6789478593414795,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 1.6789478593414795,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 1.5670180020520474,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 1.3431582874731836,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 1.2312284301837515,
+    "sensitivity": 1.0,
+    "latency_median": 5.5
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 1.0073687156048876,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.7835090010260237,
+    "sensitivity": 1.0,
+    "latency_median": 6.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.5596492864471598,
+    "sensitivity": 1.0,
+    "latency_median": 12.75
+   }
+  ],
+  "train_seconds": 22.817366123199463,
+  "epochs_run": 15,
+  "win_s": 2.0,
+  "n_params": 59745,
+  "patient": "chb05",
+  "model": "lstm",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 4.500255696346383,
+  "n_false_alarms": 22,
+  "hours": 4.8886111111111115,
+  "latency_median": 30.0,
+  "latency_mean": 30.0,
+  "latency_q25": 16.25,
+  "latency_q75": 43.75,
+  "per_seizure": [
+   {
+    "rec": "chb08_13",
+    "onset": 2417.0,
+    "offset": 2577.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb08_21",
+    "onset": 2083.0,
+    "offset": 2347.0,
+    "detected": true,
+    "latency": 57.5
+   }
+  ],
+  "precision": 0.5993690851735016,
+  "sensitivity": 0.6705882352941176,
+  "specificity": 0.9891702907819562,
+  "f1": 0.6329816768461964,
+  "auroc": 0.8970896055190217,
+  "auprc": 0.6658376559717247,
+  "tau": 0.95,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 20.251150633558723,
+    "sensitivity": 1.0,
+    "latency_median": 10.25
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 17.591908631172224,
+    "sensitivity": 1.0,
+    "latency_median": 10.25
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 15.955452014318995,
+    "sensitivity": 1.0,
+    "latency_median": 23.25
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 14.932666628785725,
+    "sensitivity": 1.0,
+    "latency_median": 23.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 14.318995397465764,
+    "sensitivity": 1.0,
+    "latency_median": 23.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 13.705324166145802,
+    "sensitivity": 1.0,
+    "latency_median": 23.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 13.296210011932494,
+    "sensitivity": 1.0,
+    "latency_median": 23.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 12.887095857719189,
+    "sensitivity": 1.0,
+    "latency_median": 23.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 12.682538780612534,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 12.47798170350588,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 12.273424626399226,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 11.659753395079266,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 11.45519631797261,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 11.250639240865958,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 11.250639240865958,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 10.84152508665265,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 10.636968009545996,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 10.636968009545996,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 10.227853855332688,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 10.227853855332688,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 10.023296778226035,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 9.81873970111938,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 9.81873970111938,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 9.614182624012727,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 9.20506846979942,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 9.20506846979942,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 9.20506846979942,
+    "sensitivity": 1.0,
+    "latency_median": 28.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 9.000511392692767,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 9.000511392692767,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 8.795954315586112,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 8.386840161372804,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 8.182283084266151,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 7.773168930052844,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 7.364054775839536,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 6.750383544519575,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 6.545826467412921,
+    "sensitivity": 1.0,
+    "latency_median": 29.25
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 5.523041081879652,
+    "sensitivity": 1.0,
+    "latency_median": 29.75
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 4.500255696346383,
+    "sensitivity": 1.0,
+    "latency_median": 30.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 3.2729132337064604,
+    "sensitivity": 1.0,
+    "latency_median": 1.25
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.40911415421330755,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   }
+  ],
+  "train_seconds": 1066.8823454380035,
+  "epochs_run": 18,
+  "firing_rates": [
+   0.11157400906085968,
+   0.1549072265625
+  ],
+  "firing_rates_test": [
+   0.08529143526496198,
+   0.1674464485311653
+  ],
+  "win_s": 2.0,
+  "n_params": 27457,
+  "patient": "chb08",
+  "model": "snn_stream_sparse",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 2.2501278481731917,
+  "n_false_alarms": 11,
+  "hours": 4.8886111111111115,
+  "latency_median": 3.0,
+  "latency_mean": 3.0,
+  "latency_q25": 2.75,
+  "latency_q75": 3.25,
+  "per_seizure": [
+   {
+    "rec": "chb08_13",
+    "onset": 2417.0,
+    "offset": 2577.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb08_21",
+    "onset": 2083.0,
+    "offset": 2347.0,
+    "detected": true,
+    "latency": 3.5
+   }
+  ],
+  "precision": 0.6498855835240275,
+  "sensitivity": 0.668235294117647,
+  "specificity": 0.9913021233051932,
+  "f1": 0.6589327146171694,
+  "auroc": 0.9666227927173258,
+  "auprc": 0.7072367252199495,
+  "tau": 0.2,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 4.2956986192397295,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 4.091141542133076,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 3.682027387919768,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 3.0683561565998065,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 2.8637990794931527,
+    "sensitivity": 1.0,
+    "latency_median": 11.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 2.659242002386499,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 2.2501278481731917,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 2.2501278481731917,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 2.045570771066538,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 1.841013693959884,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 1.841013693959884,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 2.045570771066538,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 1.841013693959884,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 1.841013693959884,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 1.6364566168532302,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 1.6364566168532302,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 1.6364566168532302,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 1.6364566168532302,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 1.4318995397465764,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 1.4318995397465764,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 1.4318995397465764,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 8.25
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 8.25
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 8.25
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 1.2273424626399225,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 1.022785385533269,
+    "sensitivity": 1.0,
+    "latency_median": 14.25
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 1.022785385533269,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.8182283084266151,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.6136712313199613,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.40911415421330755,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.20455707710665377,
+    "sensitivity": 1.0,
+    "latency_median": 15.25
+   }
+  ],
+  "train_seconds": 20.711448669433594,
+  "epochs_run": 14,
+  "win_s": 2.0,
+  "n_params": 103137,
+  "patient": "chb08",
+  "model": "cnn",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 2,
+  "n_detected": 2,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 2.2501278481731917,
+  "n_false_alarms": 11,
+  "hours": 4.8886111111111115,
+  "latency_median": 13.25,
+  "latency_mean": 13.25,
+  "latency_q25": 12.125,
+  "latency_q75": 14.375,
+  "per_seizure": [
+   {
+    "rec": "chb08_13",
+    "onset": 2417.0,
+    "offset": 2577.0,
+    "detected": true,
+    "latency": 11.0
+   },
+   {
+    "rec": "chb08_21",
+    "onset": 2083.0,
+    "offset": 2347.0,
+    "detected": true,
+    "latency": 15.5
+   }
+  ],
+  "precision": 0.4248302618816683,
+  "sensitivity": 0.5152941176470588,
+  "specificity": 0.9831443108496063,
+  "f1": 0.4657097288676236,
+  "auroc": 0.8910138995480515,
+  "auprc": 0.4464229361558715,
+  "tau": 0.7908666133880615,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 59.93522359224956,
+    "sensitivity": 1.0,
+    "latency_median": 33.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 53.59395420194329,
+    "sensitivity": 1.0,
+    "latency_median": 18.75
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 43.97977157793056,
+    "sensitivity": 1.0,
+    "latency_median": 31.25
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 39.47951588158418,
+    "sensitivity": 1.0,
+    "latency_median": 35.75
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 35.18381726234445,
+    "sensitivity": 1.0,
+    "latency_median": 12.0
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 30.683561565998065,
+    "sensitivity": 1.0,
+    "latency_median": 27.25
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 25.56963463833172,
+    "sensitivity": 1.0,
+    "latency_median": 27.25
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 24.137735098585146,
+    "sensitivity": 1.0,
+    "latency_median": 27.25
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 21.478493096198648,
+    "sensitivity": 1.0,
+    "latency_median": 27.25
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 20.864821864878685,
+    "sensitivity": 1.0,
+    "latency_median": 14.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 19.63747940223876,
+    "sensitivity": 1.0,
+    "latency_median": 14.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 19.228365248025455,
+    "sensitivity": 1.0,
+    "latency_median": 14.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 18.614694016705492,
+    "sensitivity": 1.0,
+    "latency_median": 14.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 18.205579862492186,
+    "sensitivity": 1.0,
+    "latency_median": 14.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 18.001022785385533,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 17.38735155406557,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 16.569123245638956,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 16.364566168532303,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 15.75089493721234,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 15.13722370589238,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 15.13722370589238,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 14.523552474572417,
+    "sensitivity": 1.0,
+    "latency_median": 14.75
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 13.705324166145802,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 12.682538780612534,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 12.068867549292573,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 11.046082163759303,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 9.614182624012727,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 9.20506846979942,
+    "sensitivity": 1.0,
+    "latency_median": 15.0
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 6.545826467412921,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 4.500255696346383,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 3.477470310813114,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 2.2501278481731917,
+    "sensitivity": 1.0,
+    "latency_median": 13.25
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.6136712313199613,
+    "sensitivity": 1.0,
+    "latency_median": 13.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 15.25
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 15.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  ],
+  "train_seconds": 11.093013286590576,
+  "epochs_run": 8,
+  "win_s": 2.0,
+  "n_params": 59745,
+  "patient": "chb08",
+  "model": "lstm",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.07171029042667623,
+  "n_false_alarms": 1,
+  "hours": 13.945,
+  "latency_median": 2.5,
+  "latency_mean": 2.5,
+  "latency_q25": 2.25,
+  "latency_q75": 2.75,
+  "per_seizure": [
+   {
+    "rec": "chb10_31",
+    "onset": 3801.0,
+    "offset": 3877.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb10_38",
+    "onset": 4618.0,
+    "offset": 4707.0,
+    "detected": true,
+    "latency": 3.0
+   },
+   {
+    "rec": "chb10_89",
+    "onset": 1383.0,
+    "offset": 1437.0,
+    "detected": true,
+    "latency": 2.0
+   }
+  ],
+  "precision": 0.8789237668161435,
+  "sensitivity": 0.8888888888888888,
+  "specificity": 0.9994620442319188,
+  "f1": 0.8838782412626832,
+  "auroc": 0.9837458474124857,
+  "auprc": 0.9198074629972959,
+  "tau": 0.25,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 0.21513087128002867,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 0.21513087128002867,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 0.21513087128002867,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 0.14342058085335246,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 0.07171029042667623,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   }
+  ],
+  "train_seconds": 1626.5365722179413,
+  "epochs_run": 28,
+  "firing_rates": [
+   0.10197056084871292,
+   0.15913434326648712
+  ],
+  "firing_rates_test": [
+   0.08943275732460684,
+   0.15709373261431317
+  ],
+  "win_s": 2.0,
+  "n_params": 27457,
+  "patient": "chb10",
+  "model": "snn_stream_sparse",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.0,
+  "n_false_alarms": 0,
+  "hours": 13.945,
+  "latency_median": 3.0,
+  "latency_mean": 3.0,
+  "latency_q25": 3.0,
+  "latency_q75": 3.0,
+  "per_seizure": [
+   {
+    "rec": "chb10_31",
+    "onset": 3801.0,
+    "offset": 3877.0,
+    "detected": true,
+    "latency": 3.0
+   },
+   {
+    "rec": "chb10_38",
+    "onset": 4618.0,
+    "offset": 4707.0,
+    "detected": true,
+    "latency": 3.0
+   },
+   {
+    "rec": "chb10_89",
+    "onset": 1383.0,
+    "offset": 1437.0,
+    "detected": true,
+    "latency": 3.0
+   }
+  ],
+  "precision": 0.9923857868020305,
+  "sensitivity": 0.8866213151927438,
+  "specificity": 0.9999701135684399,
+  "f1": 0.9365269461077844,
+  "auroc": 0.9817294959426289,
+  "auprc": 0.9483759399903766,
+  "tau": 0.1,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.0
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 3.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 8.0
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.0
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 9.5
+   }
+  ],
+  "train_seconds": 32.150142431259155,
+  "epochs_run": 22,
+  "win_s": 2.0,
+  "n_params": 103137,
+  "patient": "chb10",
+  "model": "cnn",
+  "seed": 0,
+  "protocol": "patient_specific"
+ },
+ {
+  "n_seizures": 3,
+  "n_detected": 3,
+  "event_sensitivity": 1.0,
+  "fa_per_hour": 0.21513087128002867,
+  "n_false_alarms": 3,
+  "hours": 13.945,
+  "latency_median": 2.5,
+  "latency_mean": 2.5,
+  "latency_q25": 2.25,
+  "latency_q75": 2.75,
+  "per_seizure": [
+   {
+    "rec": "chb10_31",
+    "onset": 3801.0,
+    "offset": 3877.0,
+    "detected": true,
+    "latency": 2.5
+   },
+   {
+    "rec": "chb10_38",
+    "onset": 4618.0,
+    "offset": 4707.0,
+    "detected": true,
+    "latency": 3.0
+   },
+   {
+    "rec": "chb10_89",
+    "onset": 1383.0,
+    "offset": 1437.0,
+    "detected": true,
+    "latency": 2.0
+   }
+  ],
+  "precision": 0.5851393188854489,
+  "sensitivity": 0.8571428571428571,
+  "specificity": 0.9973301454473003,
+  "f1": 0.6954921803127874,
+  "auroc": 0.9722791826433701,
+  "auprc": 0.7962612538012686,
+  "tau": 0.95,
+  "curve": [
+   {
+    "tau": 0.05,
+    "fa_per_hour": 7.744711366081033,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0741025641025641,
+    "fa_per_hour": 7.02760846181427,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.0982051282051282,
+    "fa_per_hour": 6.453926138400861,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1223076923076923,
+    "fa_per_hour": 6.310505557547508,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.1464102564102564,
+    "fa_per_hour": 6.167084976694156,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.17051282051282052,
+    "fa_per_hour": 5.880243814987451,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.19461538461538458,
+    "fa_per_hour": 5.593402653280745,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2187179487179487,
+    "fa_per_hour": 5.378271782000717,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2428205128205128,
+    "fa_per_hour": 5.2348512011473645,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.2669230769230769,
+    "fa_per_hour": 5.2348512011473645,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.291025641025641,
+    "fa_per_hour": 5.019720329867336,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3151282051282051,
+    "fa_per_hour": 4.876299749013984,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.33923076923076917,
+    "fa_per_hour": 4.589458587307279,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3633333333333333,
+    "fa_per_hour": 4.589458587307279,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.3874358974358974,
+    "fa_per_hour": 4.517748296880602,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.41153846153846146,
+    "fa_per_hour": 4.37432771602725,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4356410256410256,
+    "fa_per_hour": 4.159196844747221,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.4597435897435897,
+    "fa_per_hour": 4.015776263893868,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.48384615384615376,
+    "fa_per_hour": 3.8723556830405164,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5079487179487179,
+    "fa_per_hour": 3.80064539261384,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.532051282051282,
+    "fa_per_hour": 3.80064539261384,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5561538461538461,
+    "fa_per_hour": 3.6572248117604875,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.5802564102564103,
+    "fa_per_hour": 3.6572248117604875,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6043589743589743,
+    "fa_per_hour": 3.6572248117604875,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6284615384615384,
+    "fa_per_hour": 3.5855145213338115,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6525641025641026,
+    "fa_per_hour": 3.513804230907135,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.6766666666666666,
+    "fa_per_hour": 3.3703836500537827,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7007692307692307,
+    "fa_per_hour": 3.3703836500537827,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7248717948717949,
+    "fa_per_hour": 3.155252778773754,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7489743589743589,
+    "fa_per_hour": 2.9401219074937255,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.773076923076923,
+    "fa_per_hour": 2.7967013266403726,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.7971794871794872,
+    "fa_per_hour": 2.5815704553603442,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8212820512820512,
+    "fa_per_hour": 2.509860164933668,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8453846153846153,
+    "fa_per_hour": 2.223019003226963,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8694871794871795,
+    "fa_per_hour": 1.7927572606669058,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.8935897435897435,
+    "fa_per_hour": 1.3624955181068483,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9176923076923076,
+    "fa_per_hour": 0.932233775546791,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9417948717948718,
+    "fa_per_hour": 0.5019720329867335,
+    "sensitivity": 1.0,
+    "latency_median": 2.5
+   },
+   {
+    "tau": 0.9658974358974358,
+    "fa_per_hour": 0.0,
+    "sensitivity": 1.0,
+    "latency_median": 12.5
+   },
+   {
+    "tau": 0.99,
+    "fa_per_hour": 0.0,
+    "sensitivity": 0.0,
+    "latency_median": NaN
+   }
+  ],
+  "train_seconds": 11.042375564575195,
+  "epochs_run": 8,
+  "win_s": 2.0,
+  "n_params": 59745,
+  "patient": "chb10",
+  "model": "lstm",
+  "seed": 0,
+  "protocol": "patient_specific"
+ }
+]
