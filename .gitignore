@@ -1,9 +1,23 @@
-data/
+# EEG data and caches (only the top-level data/ folder; seizure/data/ is source code)
+/data/
 *.npy
 *.edf
+
+# Python / notebooks / OS
 __pycache__/
+.pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
-_results/**/parts/
+
+# Per-run working files and large saved predictions (regenerate by rerunning the configs)
+results/**/parts/
 _parts/
 preds/
+
+# Fresh run outputs; final results are committed under results/v1_full, v2_full and v3_full
+results/chbmit_*/
+results/synthetic*/
+
+# Patch files used only for merging
+*.patch
+.venv/
